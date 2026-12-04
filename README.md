@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0567-permutation-in-string](https://github.com/uchihaparv/leetcode/tree/master/0567-permutation-in-string) |
 | [0657-robot-return-to-origin](https://github.com/uchihaparv/leetcode/tree/master/0657-robot-return-to-origin) |
 | [0680-valid-palindrome-ii](https://github.com/uchihaparv/leetcode/tree/master/0680-valid-palindrome-ii) |
+| [1143-longest-common-subsequence](https://github.com/uchihaparv/leetcode/tree/master/1143-longest-common-subsequence) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/uchihaparv/leetcode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/uchihaparv/leetcode/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [2833-furthest-point-from-origin](https://github.com/uchihaparv/leetcode/tree/master/2833-furthest-point-from-origin) |
@@ -301,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0542-01-matrix](https://github.com/uchihaparv/leetcode/tree/master/0542-01-matrix) |
 | [0740-delete-and-earn](https://github.com/uchihaparv/leetcode/tree/master/0740-delete-and-earn) |
 | [1137-n-th-tribonacci-number](https://github.com/uchihaparv/leetcode/tree/master/1137-n-th-tribonacci-number) |
+| [1143-longest-common-subsequence](https://github.com/uchihaparv/leetcode/tree/master/1143-longest-common-subsequence) |
 ## Recursion
 |  |
 | ------- |
@@ -577,4 +579,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/uchihaparv/leetcode/tree/master/0416-partition-equal-subset-sum) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/uchihaparv/leetcode/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
