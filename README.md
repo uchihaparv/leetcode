@@ -210,6 +210,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/uchihaparv/leetcode/tree/master/0202-happy-number) |
 | [0258-add-digits](https://github.com/uchihaparv/leetcode/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/uchihaparv/leetcode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/uchihaparv/leetcode/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/uchihaparv/leetcode/tree/master/0509-fibonacci-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/uchihaparv/leetcode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1137-n-th-tribonacci-number](https://github.com/uchihaparv/leetcode/tree/master/1137-n-th-tribonacci-number) |
@@ -601,4 +602,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1143-longest-common-subsequence](https://github.com/uchihaparv/leetcode/tree/master/1143-longest-common-subsequence) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/uchihaparv/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
